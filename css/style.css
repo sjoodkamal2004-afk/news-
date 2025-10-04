@@ -1,0 +1,359 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: arial;
+}
+body{
+    background-color:DED3C4 ;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+    margin-top: 10px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: 202124;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links li a:hover{
+    color:547792;
+}
+.line {
+    border: none;           
+    height: 1px;          
+    background-color: black;             
+    margin-top: 10px;
+    margin-bottom: 10px;   
+    margin-right: 94px;     
+    margin-left: 94px; 
+}
+.topics{
+   display:flex;
+   justify-content: center;
+}
+.vraity{
+    display:flex;
+    width:20%;
+    margin-right: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    padding: 10px;
+    
+}
+.vraity:hover{
+    transform: scale(1.05);
+    transition: all 0.5s ease;
+}
+.content1{
+   margin-top: 10px;
+    
+}
+.content1 h2{
+    font-size: 16px;
+}
+.content1 p{
+    font-size: 12px;
+}
+.vraity img{
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.live-updates{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.live-updates h3 span{
+   color: red;
+   font-size: 10px;
+   
+}
+.live-updates h3{
+    position: absolute;
+    left:117;
+    top:330px;
+    z-index: 1;
+    font-size: 14px;
+    width: 7%;
+    background-color: white;
+    height: 40px;
+    padding:10px 0;
+    border-radius: 5px;
+
+}
+.live-updates img{
+   position: relative;
+   border-radius: 10px;
+   
+}
+.buttons{
+    display: flex;
+    margin-left: 94px;
+    margin-top: 20px;
+}
+.buttons button{
+    background-color:DED3C4;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    margin-right:20px ;
+}
+.buttons button:hover{
+    color:#547792; 
+    border: 1px solid #547792; 
+}
+.p p{
+    margin-left: 94px;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.begining{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 94px;
+    margin-right: 94px;
+    margin-top: 100px;
+}
+.begining h4{
+    font-size: 18px;
+}
+.begining a{
+    font-size: 14px;
+    margin: 0 5px;
+    text-decoration: none;
+    color: black;
+}
+.begining a span{
+    border: 1px solid black;
+    border-radius: 50%;
+    padding:5px;
+    
+}
+.latest-news{
+    margin-top: 10px;
+    margin-left: 94px;
+    margin-left: 94px;
+    display: flex;
+}
+.left-side img{
+    border-radius: 10px;
+    position: relative;
+    height: 500px;
+    width: 600px;
+}
+.play i{
+    color: white;
+    width:60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    position: absolute;
+    z-index: 1;
+    left:350px;
+    top:1360px;
+
+
+}
+.left-side a {
+    color: white;
+}
+.left-side h5{
+    font-size: 12px;
+    color: white;
+    margin-top: 10px;
+}
+.positon{
+    z-index: 1;
+    left:120px;
+    position: absolute;
+    top:1580px;
+}
+.right-side{
+    display: flex;
+    margin-left:65px;
+}
+.right p{
+    font-weight: bolder;
+}
+.right h5{
+    font-size: 12px;
+    font-weight: lighter;
+    margin-top: 10px;
+}
+.first{
+    margin-bottom: 235px;
+    margin-top: 50px;
+}
+.right img{
+    height: 200px;
+    width: 250px;
+    margin-left: 210px;
+    border-radius: 10px;
+    margin-right: 100px;
+}
+.second{
+    margin-bottom: 99px;
+}
+.spechese{
+    margin-top: 10px;
+    margin-left: 94px;
+    margin-left: 94px;
+    display: flex;
+    margin-top: 30px;
+}
+.spechese img{
+    width: 350px;
+    height: 300px;
+    border-radius: 10px;
+}
+.spechese1{
+    margin-right: 136px; 
+}
+.spechese1 p{
+    margin-top: 10px;
+    font-weight: bold;
+}
+.spechese1 h5{
+    margin-top: 10px;
+    font-weight: lighter;
+}
+.world-news{
+    display: flex;
+    margin: 10px 94px;
+    justify-content: center;
+}
+.left2 img{
+    position: relative;
+    border-radius: 10px;
+    margin-right: 40px;
+    height: 595px;
+    width: 600px;
+
+}
+.social-movements{
+    position: absolute;
+    background-color: white;
+    border-radius: 10px;
+    left: 280px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    padding-right: 80px;
+    top: 2215px;
+}
+.social-movements p{
+    margin-bottom: 200px;
+}
+.social-movements button{
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: 1px solid #000;
+    margin-bottom: 10px;
+}
+.right2 .right22{
+    display: flex;
+    margin-bottom: 25px;
+}
+.right2 .right22 h5{
+    margin-top: 40px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    font-weight: lighter;
+}
+.right2 .right22 p{
+    margin-left: 10px;
+    font-size: 20px;
+}
+.technology{
+    display: flex;
+    margin-left: 94px;
+    margin-right: 94px;
+}
+.tec{
+    margin-right: 31px;
+}
+.tec img{
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.tec h5{
+    font-weight: lighter;
+    margin-bottom: 10px;
+}
+.Podcast{
+    margin-bottom: 150px;
+}
+.pod{
+    display: flex;
+    margin-left: 94px;
+    margin-right: 94px;
+    margin-bottom: 30px;
+}
+.pod img{
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.pod .pod1{
+    display: flex;
+}
+.pod1 h5{
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.pod1 h6{
+    margin-top: 30px;
+    font-weight: lighter;
+    margin-left: 10px;
+}
+.pod1 p{
+    margin-top: 10px;
+    font-weight: lighter;
+    margin-left: 10px;
+    font-size: small;
+}
+.footer{
+    margin-top: 30px;
+}
+.footer h2,h6{
+    margin-left: 94px;
+    
+}
+.footer-icons,
+.footer-discription{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-icons{
+    margin-right: 94px;
+}
+.footer-icons .social{
+    margin-right: 10px;
+}
